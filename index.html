@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2000s Song Quote Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">2000s Song Quote Generator</h1>
+            <p class="subtitle">Discover memorable lines from the decade's biggest hits</p>
+        </header>
+
+        <main class="main-content">
+            <div class="quote-display">
+                <div class="quote-card">
+                    <div class="quote-text" id="quoteText">
+                        Click the button below to generate your first quote!
+                    </div>
+                    <div class="quote-info" id="quoteInfo">
+                        <span class="song-title" id="songTitle"></span>
+                        <span class="artist-name" id="artistName"></span>
+                        <span class="year" id="year"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mode Toggle -->
+            <div class="mode-toggle">
+                <button class="mode-btn active" id="generatorModeBtn">Quote Generator</button>
+                <button class="mode-btn" id="quizModeBtn">Quiz Mode</button>
+            </div>
+
+            <!-- Generator Mode Controls -->
+            <div class="controls generator-controls" id="generatorControls">
+                <button class="generate-btn" id="generateBtn">
+                    <span class="btn-text">Generate Quote</span>
+                    <div class="btn-shimmer"></div>
+                </button>
+                
+                <div class="filter-controls">
+                    <select class="genre-filter" id="genreFilter">
+                        <option value="all">All Genres</option>
+                        <option value="pop">Pop</option>
+                        <option value="rock">Rock</option>
+                        <option value="hip-hop">Hip-Hop</option>
+                        <option value="r&b">R&B</option>
+                        <option value="alternative">Alternative</option>
+                        <option value="country">Country</option>
+                    </select>
+                    
+                    <select class="year-filter" id="yearFilter">
+                        <option value="all">All Years</option>
+                        <option value="2000-2002">2000-2002</option>
+                        <option value="2003-2005">2003-2005</option>
+                        <option value="2006-2009">2006-2009</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Quiz Mode Controls -->
+            <div class="controls quiz-controls hidden" id="quizControls">
+                <div class="quiz-input-container">
+                    <input type="text" class="quiz-input" id="quizInput" placeholder="Guess the song title or artist..." maxlength="100">
+                    <button class="guess-btn" id="guessBtn">Guess</button>
+                </div>
+                
+                <div class="quiz-actions">
+                    <button class="quiz-action-btn" id="skipBtn">Skip</button>
+                    <button class="quiz-action-btn" id="newQuizBtn">New Quiz</button>
+                    <button class="quiz-action-btn" id="hintBtn">Hint</button>
+                </div>
+
+                <div class="quiz-result" id="quizResult"></div>
+            </div>
+
+            <div class="stats">
+                <!-- Generator Mode Stats -->
+                <div class="generator-stats" id="generatorStats">
+                    <div class="stat-item">
+                        <span class="stat-number" id="totalQuotes">100</span>
+                        <span class="stat-label">Total Songs</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" id="quotesGenerated">0</span>
+                        <span class="stat-label">Quotes Generated</span>
+                    </div>
+                </div>
+                
+                <!-- Quiz Mode Stats -->
+                <div class="quiz-stats hidden" id="quizStats">
+                    <div class="stat-item">
+                        <span class="stat-number" id="currentScore">0</span>
+                        <span class="stat-label">Current Score</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" id="currentStreak">0</span>
+                        <span class="stat-label">Current Streak</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" id="bestStreak">0</span>
+                        <span class="stat-label">Best Streak</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 2000s Song Quote Generator. For entertainment purposes only.</p>
+        </footer>
+    </div>
+
+    <div class="background-animation">
+        <div class="floating-note">♪</div>
+        <div class="floating-note">♫</div>
+        <div class="floating-note">♪</div>
+        <div class="floating-note">♫</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

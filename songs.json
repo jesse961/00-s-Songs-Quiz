@@ -1,0 +1,184 @@
+{
+  "songs": [
+    {
+      "id": 1,
+      "title": "Hey Ya!",
+      "artist": "OutKast",
+      "year": 2003,
+      "genre": "hip-hop",
+      "quote": "Shake it like a Polaroid picture",
+      "context": "Famous hook from the infectious dance hit"
+    },
+    {
+      "id": 2,
+      "title": "Mr. Brightside",
+      "artist": "The Killers",
+      "year": 2004,
+      "genre": "rock",
+      "quote": "It started out with a kiss, how did it end up like this?",
+      "context": "Opening line of the iconic rock anthem"
+    },
+    {
+      "id": 3,
+      "title": "Crazy",
+      "artist": "Gnarls Barkley",
+      "year": 2006,
+      "genre": "alternative",
+      "quote": "I remember when, I remember when I lost my mind",
+      "context": "Memorable opening from the soulful hit"
+    },
+    {
+      "id": 4,
+      "title": "Since U Been Gone",
+      "artist": "Kelly Clarkson",
+      "year": 2004,
+      "genre": "pop",
+      "quote": "Since you been gone, I can breathe for the first time",
+      "context": "Empowering chorus from the breakup anthem"
+    },
+    {
+      "id": 5,
+      "title": "Hollaback Girl",
+      "artist": "Gwen Stefani",
+      "year": 2005,
+      "genre": "pop",
+      "quote": "This my stuff, this my stuff",
+      "context": "Confident declaration from the pop hit"
+    },
+    {
+      "id": 6,
+      "title": "Gold Digger",
+      "artist": "Kanye West ft. Jamie Foxx",
+      "year": 2005,
+      "genre": "hip-hop",
+      "quote": "She take my money when I'm in need",
+      "context": "Ray Charles-sampling chorus hook"
+    },
+    {
+      "id": 7,
+      "title": "Hips Don't Lie",
+      "artist": "Shakira ft. Wyclef Jean",
+      "year": 2006,
+      "genre": "pop",
+      "quote": "My hips don't lie and I'm starting to feel it's right",
+      "context": "The infectious title hook"
+    },
+    {
+      "id": 8,
+      "title": "Umbrella",
+      "artist": "Rihanna ft. Jay-Z",
+      "year": 2007,
+      "genre": "pop",
+      "quote": "Under my umbrella, ella, ella",
+      "context": "The catchy repeated chorus"
+    },
+    {
+      "id": 9,
+      "title": "I Kissed a Girl",
+      "artist": "Katy Perry",
+      "year": 2008,
+      "genre": "pop",
+      "quote": "I kissed a girl and I liked it",
+      "context": "Bold title declaration"
+    },
+    {
+      "id": 10,
+      "title": "Poker Face",
+      "artist": "Lady Gaga",
+      "year": 2008,
+      "genre": "pop",
+      "quote": "Can't read my poker face",
+      "context": "The mysterious chorus hook"
+    },
+    {
+      "id": 11,
+      "title": "Beautiful Day",
+      "artist": "U2",
+      "year": 2000,
+      "genre": "rock",
+      "quote": "It's a beautiful day, don't let it get away",
+      "context": "Uplifting message from the millennium opener"
+    },
+    {
+      "id": 12,
+      "title": "Fallin'",
+      "artist": "Alicia Keys",
+      "year": 2001,
+      "genre": "r&b",
+      "quote": "I keep on fallin' in and out of love with you",
+      "context": "Emotional chorus from her debut hit"
+    },
+    {
+      "id": 13,
+      "title": "In Da Club",
+      "artist": "50 Cent",
+      "year": 2003,
+      "genre": "hip-hop",
+      "quote": "Go shorty, it's your birthday",
+      "context": "Party anthem hook"
+    },
+    {
+      "id": 14,
+      "title": "Yeah!",
+      "artist": "Usher ft. Lil Jon & Ludacris",
+      "year": 2004,
+      "genre": "r&b",
+      "quote": "Yeah! What's up?",
+      "context": "High-energy opening exclamation"
+    },
+    {
+      "id": 15,
+      "title": "Boulevard of Broken Dreams",
+      "artist": "Green Day",
+      "year": 2004,
+      "genre": "rock",
+      "quote": "I walk a lonely road, the only one that I have ever known",
+      "context": "Introspective opening verse"
+    },
+    {
+      "id": 16,
+      "title": "Toxic",
+      "artist": "Britney Spears",
+      "year": 2003,
+      "genre": "pop",
+      "quote": "I'm addicted to you, don't you know that you're toxic?",
+      "context": "Seductive chorus declaration"
+    },
+    {
+      "id": 17,
+      "title": "Drop It Like It's Hot",
+      "artist": "Snoop Dogg ft. Pharrell",
+      "year": 2004,
+      "genre": "hip-hop",
+      "quote": "When the pimp's in the crib, drop it like it's hot",
+      "context": "Smooth directive from the laid-back hit"
+    },
+    {
+      "id": 18,
+      "title": "Lose Yourself",
+      "artist": "Eminem",
+      "year": 2002,
+      "genre": "hip-hop",
+      "quote": "You only get one shot, do not miss your chance to blow",
+      "context": "Motivational message about seizing opportunities"
+    },
+    {
+      "id": 19,
+      "title": "Milkshake",
+      "artist": "Kelis",
+      "year": 2003,
+      "genre": "r&b",
+      "quote": "My milkshake brings all the boys to the yard",
+      "context": "Confident boast from the quirky hit"
+    },
+    {
+      "id": 20,
+      "title": "SexyBack",
+      "artist": "Justin Timberlake",
+      "year": 2006,
+      "genre": "pop",
+      "quote": "I'm bringing sexy back",
+      "context": "Bold declaration of return to form"
+    }
+  ]
+}
